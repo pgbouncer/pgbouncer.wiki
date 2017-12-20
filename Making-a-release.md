@@ -4,7 +4,7 @@
 
 - Check out the `pgbouncer` and `pgbouncer.github.io` repositories next to each other.
 - Make sure that you can build both pgbouncer and the web site locally.
-- Check that Travis CI is building successfully.
+- Check that Travis CI is building successfully. [![Build Status](https://travis-ci.org/pgbouncer/pgbouncer.svg?branch=master)](https://travis-ci.org/pgbouncer/pgbouncer)
 
 ## Code changes
 
