@@ -12,7 +12,6 @@
 - Update the following files with new version number and date:
     - `NEWS.rst`
     - version number in `configure.ac`
-    - `debian/changelog`
 - `git commit -m 'vX.Y.Z'`
 - `git tag pgbouncer_X_Y_Z`
 - Build the release tarball: `git clean -fdx; ./autogen.sh; ./configure; make dist`
