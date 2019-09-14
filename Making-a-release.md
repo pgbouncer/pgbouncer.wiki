@@ -30,6 +30,5 @@
 - [Gitter](https://gitter.im/pgbouncer/pgbouncer)
 - pgsql-announce ([example](https://www.postgresql.org/message-id/c994bb01-943e-b654-0fdd-c167af142d11%402ndquadrant.com))
 - PostgreSQL web site [news](https://www.postgresql.org/account/news/new/) ([example](https://www.postgresql.org/about/news/1879/))
-- (optionally, tweet from personal account)
 
 For consistency, announcements should link to the release post on the web site and use the text from the post.
