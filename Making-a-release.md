@@ -10,7 +10,7 @@
 
 - Update libusual if changes are pending.
 - Update the following files with new version number and date:
-    - `NEWS.rst`
+    - `NEWS.md`
     - version number in `configure.ac`
 - `git commit -m 'vX.Y.Z'`
 - `git tag pgbouncer_X_Y_Z`
