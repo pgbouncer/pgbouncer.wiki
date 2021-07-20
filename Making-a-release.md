@@ -4,7 +4,7 @@
 
 - Check out the `pgbouncer` and `pgbouncer.github.io` repositories next to each other.
 - Make sure that you can build both pgbouncer and the web site locally.
-- Check that Travis CI and AppVeyor are building successfully. [![Build Status](https://travis-ci.org/pgbouncer/pgbouncer.svg?branch=master)](https://travis-ci.org/pgbouncer/pgbouncer) [![Build status](https://ci.appveyor.com/api/projects/status/ir3mcmthb5xwvx2s/branch/master?svg=true)](https://ci.appveyor.com/project/petere/pgbouncer-pgbouncer/branch/master)
+- Check that Cirrus CI and AppVeyor are building successfully. [![Build Status](https://api.cirrus-ci.com/github/pgbouncer/pgbouncer.svg)](https://cirrus-ci.com/github/pgbouncer/pgbouncer) [![Build status](https://ci.appveyor.com/api/projects/status/ir3mcmthb5xwvx2s/branch/master?svg=true)](https://ci.appveyor.com/project/petere/pgbouncer-pgbouncer/branch/master)
 
 
 ## Code changes
