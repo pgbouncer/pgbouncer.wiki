@@ -24,7 +24,7 @@
 - Write a release post in `_posts`.
 - `git commit -a -m 'vX.Y.Z'` (no tag)
 - When satisfied, push all the changes in both repositories.
-- Make a GitHub release from the tag.  (Copy the already Markdown-formatted part of the changelog from `NEWS.md`.)
+- Make a GitHub release from the tag.  (Copy the already Markdown-formatted part of the changelog from `NEWS.md`. But adjust the line breaks, since GitHub interprets them differently.)
 
 ## Announcements
 
