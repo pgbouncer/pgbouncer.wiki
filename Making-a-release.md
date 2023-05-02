@@ -9,7 +9,7 @@
 
 ## Code changes
 
-- Update libusual if changes are pending.
+- Update [libusual](https://github.com/libusual/libusual) if changes are pending.
 - Update the following files with new version number and date:
     - `NEWS.md`
     - version number in `configure.ac`
