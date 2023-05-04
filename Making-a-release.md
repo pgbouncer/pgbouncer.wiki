@@ -15,7 +15,9 @@
     - version number in `configure.ac`
 - `git commit -m 'vX.Y.Z'`
 - `git tag pgbouncer_X_Y_Z`
-- Build the release tarball: `git clean -fdx; ./autogen.sh; ./configure; make dist`
+- Build the release tarball:
+    - manual: `git clean -fdx; ./autogen.sh; ./configure; make dist`
+    - better: The release tarball is built as a CI artifact. Download it from there. (Use the first job, just for consistency.)
 
 ## Update the web site
 
@@ -25,6 +27,7 @@
 - `git commit -a -m 'vX.Y.Z'` (no tag)
 - When satisfied, push all the changes in both repositories.
 - Make a GitHub release from the tag.  (Copy the already Markdown-formatted part of the changelog from `NEWS.md`. But adjust the line breaks, since GitHub interprets them differently.)
+    - To the release, attach the tarball and also the Windows binary zip files built on CI.
 
 ## Announcements
 
