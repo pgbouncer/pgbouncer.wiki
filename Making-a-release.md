@@ -14,7 +14,7 @@
     - `NEWS.md`
     - version number in `configure.ac`
 - `git commit -m 'vX.Y.Z'`
-- `git tag pgbouncer_X_Y_Z`
+- `git tag -am '' pgbouncer_X_Y_Z`
 - Build the release tarball:
     - manual: `git clean -fdx; ./autogen.sh; ./configure; make dist`
     - better: The release tarball is built as a CI artifact. Download it from there. (Use the first job, just for consistency.)
