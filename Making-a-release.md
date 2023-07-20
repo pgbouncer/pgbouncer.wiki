@@ -36,6 +36,8 @@ Only continue with these steps if you're happy with all the changes. First doubl
 - [ ] The release date in the filename of the release post in `_posts`.
 - [ ] The version numbers everywhere.
 
+If you checked those then continue with the following steps:
+
 - Merge the PR on the code repo. Make sure the commit is called `vX.Y.Z` (without PR number)
 - In the code repo:
   - `git checkout master`
