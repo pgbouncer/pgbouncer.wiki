@@ -21,7 +21,7 @@
 
 ## Update the web site
 
-- Copy release tarball into a new directory under `downloads/`.  (This is the canonical location of the release tarball.  The GitHub releases feature is secondary.)
+- Copy the release tarball into a new directory under `downloads/files/X.Y.Z`.  (This is the canonical location of the release tarball.  The GitHub releases feature is secondary.)
 - `make doc` (This updates `_data/downloads.json`, `changelog.md`, and other files, and copies over documentation files from the `pgbouncer` repository.)
 - Write a release post in `_posts`.
 - `git commit -a -m 'vX.Y.Z'` (no tag)
