@@ -31,7 +31,11 @@
 
 
 ## Irrecoverable changes ahead
-Only continue with these steps
+Only continue with these steps if you're happy with all the changes. First double check:
+- [ ] The release date in the `NEWS.md` file. 
+- [ ] The release date in the filename of the release post in `_posts`.
+- [ ] The version numbers everywhere.
+
 - Merge the PR on the code repo. Make sure the commit is called `vX.Y.Z` (without PR number)
 - In the code repo:
   - `git checkout master`
