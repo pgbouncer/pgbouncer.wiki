@@ -53,6 +53,6 @@ If you checked those then continue with the following steps:
 ## Announcements
 
 - [Gitter](https://gitter.im/pgbouncer/pgbouncer)
-- PostgreSQL web site [news](https://www.postgresql.org/account/news/new/) ([example](https://www.postgresql.org/about/news/pgbouncer-1150-released-2118/)) (You can write and save a draft ahead of time.)
+- PostgreSQL web site [news](https://www.postgresql.org/account/news/new/) ([example](https://www.postgresql.org/about/news/pgbouncer-1200-released-2679/)) (You can write and save a draft ahead of time.)
 
 For consistency, announcements should link to the release post on the web site and use the text from the post.
