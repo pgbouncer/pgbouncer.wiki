@@ -33,6 +33,7 @@
 ## Irrecoverable changes ahead
 Only continue with these steps if you're happy with all the changes. First double check:
 - [ ] The release date in the `NEWS.md` file. 
+- [ ] The "funny name" in the `NEWS.md` file
 - [ ] The release date in the filename of the release post in `_posts`.
 - [ ] The version numbers everywhere.
 
