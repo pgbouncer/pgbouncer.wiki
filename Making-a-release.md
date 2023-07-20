@@ -11,7 +11,7 @@
 
 - Update [libusual](https://github.com/libusual/libusual) and [uthash](https://github.com/troydhanson/uthash) if changes are pending.
 - Update the version number in `NEWS.md` and `configure.ac`
-- Choose a funny name for the release in `NEWS.md`
+- Choose a "funny name" for the release in `NEWS.md`
 - Add all the changes to the changelog entry
 - `git commit -m 'vX.Y.Z'`
 - Create a PR
