@@ -10,14 +10,15 @@
 ## Code changes
 
 - Update [libusual](https://github.com/libusual/libusual) and [uthash](https://github.com/troydhanson/uthash) if changes are pending.
-- Update the following files with new version number and date:
-    - `NEWS.md`
-    - version number in `configure.ac`
+- Update the version number in `NEWS.md` and `configure.ac`
+- Choose a funny name for the release in `NEWS.md`
+- Add all the changes to the changelog entry
 - `git commit -m 'vX.Y.Z'`
-- `git tag -am '' pgbouncer_X_Y_Z`
-- Build the release tarball:
-    - manual: `git clean -fdx; ./autogen.sh; ./configure; make dist`
-    - better: The release tarball is built as a CI artifact. Download it from there. (Use the first job, just for consistency.)
+- Create a PR
+- Wait for reviews
+- Update the date in `NEWS.md`
+- Wait for the CI build to complete and download the release tarball from there. (Use the first job, just for consistency.)
+- DO NOT MERGE THE PR YET.
 
 ## Update the web site
 
@@ -25,7 +26,19 @@
 - `make doc` (This updates `_data/downloads.json`, `changelog.md`, and other files, and copies over documentation files from the `pgbouncer` repository.)
 - Write a release post in `_posts`.
 - `git commit -a -m 'vX.Y.Z'` (no tag)
-- When satisfied, push all the changes in both repositories.
+- DO NOT PUSH YET
+
+
+
+## Irrecoverable changes ahead
+- Merge the PR on the code repo
+- In the code repo:
+  - `git checkout master`
+  - `git pull`
+  - `git tag -am '' pgbouncer_X_Y_Z`
+  - `git push --tags`
+- In the website repo:
+  - `git push`
 - Make a GitHub release from the tag.  (Copy the already Markdown-formatted part of the changelog from `NEWS.md`. But adjust the line breaks, since GitHub interprets them differently.)
     - To the release, attach the tarball and also the Windows binary zip files built on CI.
 
