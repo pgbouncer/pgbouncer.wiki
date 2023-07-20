@@ -31,7 +31,8 @@
 
 
 ## Irrecoverable changes ahead
-- Merge the PR on the code repo
+Only continue with these steps
+- Merge the PR on the code repo. Make sure the commit is called `vX.Y.Z` (without PR number)
 - In the code repo:
   - `git checkout master`
   - `git pull`
