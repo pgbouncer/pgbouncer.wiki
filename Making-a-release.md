@@ -10,6 +10,9 @@
 ## Code changes
 
 - Update [libusual](https://github.com/libusual/libusual) and [uthash](https://github.com/troydhanson/uthash) if changes are pending.
+  ```
+  git submodule update --recursive --remote
+  ```
 - Update the version number in `NEWS.md` and `configure.ac`
 - Choose a "funny name" for the release in `NEWS.md`
 - Add all the changes to the changelog entry
