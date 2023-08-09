@@ -42,7 +42,7 @@ Only continue with these steps if you're happy with all the changes. First doubl
 
 If you checked those then continue with the following steps:
 
-- Merge the PR on the code repo. Make sure the commit is called `vX.Y.Z` (without PR number)
+- Merge the PR on the code repo using "squash merge". Make sure the commit is called `vX.Y.Z` (without PR number)
 - In the code repo:
   - `git checkout master`
   - `git pull`
