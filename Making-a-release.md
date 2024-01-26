@@ -19,7 +19,7 @@
 - `git commit -m 'vX.Y.Z'`
 - Create a PR
 - Wait for reviews
-- Update the date in `NEWS.md`
+- Update the releasedate in `NEWS.md`
 - Wait for the CI build to complete and download the release tarball from there. (Use the first job, just for consistency.)
 - DO NOT MERGE THE PR YET.
 
