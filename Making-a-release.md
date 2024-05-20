@@ -18,6 +18,7 @@
 - Add all the changes to the changelog entry
 - `git commit -m 'vX.Y.Z'`
 - Create a PR
+- Run the manually triggered Cirrus CI tasks.
 - Wait for reviews
 - Update the releasedate in `NEWS.md`
 - Wait for the CI build to complete and download the release tarball from there. (Use the first job, just for consistency.)
