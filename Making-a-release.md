@@ -5,7 +5,7 @@
 - Check out the `pgbouncer` and `pgbouncer.github.io` repositories next to each other.
 - Make sure that you can build both pgbouncer and the web site locally.
 - Check that Cirrus CI is building successfully. [![Build Status](https://api.cirrus-ci.com/github/pgbouncer/pgbouncer.svg)](https://cirrus-ci.com/github/pgbouncer/pgbouncer)
-
+- IMPORTANT: The steps below try to make sure that you don't push a tag for a wrong binary. If that happens anyway, start a new release. Version numbers are cheap.
 
 ## Code changes
 
