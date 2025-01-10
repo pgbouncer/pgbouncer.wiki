@@ -51,7 +51,9 @@ If you checked those then continue with the following steps:
   - `git push --tags`
 - In the website repo:
   - `git push`
-- Make a GitHub release from the tag.  (Copy the already Markdown-formatted part of the changelog from `NEWS.md`. But adjust the line breaks, since GitHub interprets them differently.)
+- Make a GitHub release from the tag. 
+    - Use the "Generate release notes" button to get a list of new contributors and "Full changelog" link, but remove the "What's changed" section.
+    - Copy the already Markdown-formatted part of the changelog from `NEWS.md`. But adjust the line breaks, since GitHub interprets them differently.
     - To the release, attach the tarball and also the Windows binary zip files built on CI.
 
 ## Announcements
