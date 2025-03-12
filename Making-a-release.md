@@ -21,6 +21,7 @@
 - Run the manually triggered Cirrus CI tasks.
 - Wait for reviews
 - Update the releasedate in `NEWS.md`
+- MAKE SURE THE BRANCH IS FULLY REBASED
 - Wait for the CI build to complete and download the release tarball from there. (Use the first job, just for consistency.)
 - DO NOT MERGE THE PR YET.
 
