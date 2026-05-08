@@ -45,7 +45,7 @@ If you checked those then continue with the following steps:
   - `git checkout master`
   - `git pull`
   - `git tag -am '' pgbouncer_X_Y_Z`
-  - `git push --tags origin`
+  - `git push origin pgbouncer_X_Y_Z`
 - In the website repo:
   - `git push`
 - Make a GitHub release from the tag. 
