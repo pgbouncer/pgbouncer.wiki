@@ -14,7 +14,7 @@
 - Add all the changes to the changelog entry
 - `git commit -m 'vX.Y.Z'`
 - Create a PR
-- Run the manually triggered Cirrus CI tasks.
+- Add the `ci-full` label to the PR
 - Wait for reviews
 - Update the releasedate in `NEWS.md`
 - MAKE SURE THE BRANCH IS FULLY REBASED
