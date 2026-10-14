@@ -9,7 +9,7 @@
 
 ## Code changes
 
-- Update the version number in `NEWS.md` and `configure.ac`
+- Update the version number in `NEWS.md` and `configure.ac` and `meson.build`
 - Choose a "funny name" for the release in `NEWS.md`
 - Add all the changes to the changelog entry
 - `git commit -m 'vX.Y.Z'`
