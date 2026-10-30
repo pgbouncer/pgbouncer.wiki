@@ -13,6 +13,10 @@ Here are some fun badges.
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/15902/badge)](https://www.bestpractices.dev/en/projects/15902)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/pgbouncer/pgbouncer/badge)](https://scorecard.dev/viewer/?uri=github.com/pgbouncer/pgbouncer)
 
+## Linux Foundation
+
+[![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=pgbouncer)](https://insights.linuxfoundation.org/project/pgbouncer)
+
 ## Repology
 
 [![Latest version](https://repology.org/badge/latest-versions/pgbouncer.svg?header=latest)](https://github.com/pgbouncer/pgbouncer/releases/latest)
