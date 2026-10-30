@@ -21,7 +21,20 @@ Maintainers who are no longer active are listed as maintainers emeriti
 below. They retain admin access but are expected not to exercise it
 unless they reactivate themselves or as a backup.
 
-Changes to roles are done by consensus of the active maintainers.
+## Granting access
+
+<!-- OSPS-GV-04.01 -->
+
+New maintainers and committers are added by consensus of the active
+maintainers. The candidate should have been involved with PgBouncer
+for some time, for example by writing patches, reviewing pull
+requests, or answering issues; this is a judgment call. The active
+maintainers also need to be confident about the identity of the
+candidate, which in practice usually means that one of them knows the
+person from the PostgreSQL community or professionally.
+
+Similarly, changes to roles are done by consensus of the active
+maintainers.
 
 ## Current members
 
