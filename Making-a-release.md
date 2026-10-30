@@ -18,7 +18,7 @@
 - Wait for reviews
 - Update the releasedate in `NEWS.md`
 - MAKE SURE THE BRANCH IS FULLY REBASED
-- Wait for the CI build to complete and download the `pgbouncer-tarball-autoconf` tarball from there. (Use the first job, just for consistency.)
+- Wait for the CI build to complete and download the `pgbouncer-tarball-autoconf` tarball as well as the `pgbouncer-windows-zip` artifact from there.
 - DO NOT MERGE THE PR YET.
 
 ## Update the web site
