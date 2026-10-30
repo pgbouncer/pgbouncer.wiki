@@ -2,7 +2,7 @@
 
 Here are some fun badges.
 
-## GitHub
+## GitHub Actions
 
 [![CI](https://github.com/pgbouncer/pgbouncer/actions/workflows/pgbouncer-ci.yml/badge.svg?branch=master)](https://github.com/pgbouncer/pgbouncer/actions/workflows/pgbouncer-ci.yml?query=branch%3Amaster)
 [![OSPS Baseline](https://github.com/pgbouncer/pgbouncer/actions/workflows/osps-baseline.yml/badge.svg?branch=master)](https://github.com/pgbouncer/pgbouncer/actions/workflows/osps-baseline.yml)
