@@ -24,9 +24,9 @@ Here are some fun badges.
 
 ## Shields.io
 
-[![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](COPYRIGHT)
+[![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](https://github.com/pgbouncer/pgbouncer/blob/master/COPYRIGHT)
 [![Language: C](https://img.shields.io/badge/language-C-blue.svg)](https://github.com/pgbouncer/pgbouncer)
-[![Security policy](https://img.shields.io/badge/security-policy-brightgreen.svg)](SECURITY.md)
+[![Security policy](https://img.shields.io/badge/security-policy-brightgreen.svg)](https://github.com/pgbouncer/pgbouncer/blob/master/SECURITY.md)
 [![Release date](https://img.shields.io/github/release-date/pgbouncer/pgbouncer)](https://github.com/pgbouncer/pgbouncer/releases/latest)
 [![Last commit](https://img.shields.io/github/last-commit/pgbouncer/pgbouncer/master)](https://github.com/pgbouncer/pgbouncer/commits/master)
 [![Open issues](https://img.shields.io/github/issues/pgbouncer/pgbouncer)](https://github.com/pgbouncer/pgbouncer/issues)
